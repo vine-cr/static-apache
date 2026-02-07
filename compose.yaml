@@ -1,0 +1,6 @@
+services:
+  apache2:
+    build: .
+    container_name: static_apache
+    ports:
+      - "8080:80"
